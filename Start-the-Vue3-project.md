@@ -8,7 +8,7 @@ npm install primeicons
 ```
 
 ### Config project
-- In tsconfig.json, add the following complier options to enable import through alias “@/components/SideBar” 
+- In tsconfig.json, add the following complier options to enable import through alias like “@/components/SideBar” 
 ```
 "compilerOptions": {
     "baseUrl": ".", // Base directory for resolving non-relative module names
@@ -36,7 +36,7 @@ resolve: {
   },
 
 ```
-- Config style library, automatically import and register PrimeVue components
+- Config UI library PrimeVue, automatically import and register PrimeVue components
 ```
 npm i unplugin-vue-components -D
 ```
